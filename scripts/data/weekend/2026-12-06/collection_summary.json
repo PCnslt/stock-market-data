@@ -1,13 +1,11 @@
 {
-  "collection_time": "2026-12-06T18:44:49.411022+00:00",
+  "collection_time": "2026-12-06T21:53:33.143382+00:00",
   "date": "2026-12-06",
   "day_type": "weekend",
-  "commit_type": "weekend_alternative",
+  "commit_type": "weekend_summary",
   "files_collected": [
-    "data/weekend/2026-12-06/historical/historical_backfill.json",
-    "data/weekend/2026-12-06/economic/economic_indicators.json",
-    "data/weekend/2026-12-06/sec_filings/sec_filings.json"
+    "data/weekend/2026-12-06/summaries/weekly_summary.json"
   ],
-  "total_files": 3,
+  "total_files": 1,
   "status": "success"
 }
