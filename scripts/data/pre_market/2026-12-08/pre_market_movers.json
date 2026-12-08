@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-08T20:28:06.150362",
+  "data_source": "alpha_vantage",
+  "gainers": [
+    {
+      "symbol": "AMZN",
+      "price": 255.26,
+      "change": 0.74,
+      "change_percent": 0.2907,
+      "volume": 30145909
+    },
+    {
+      "symbol": "META",
+      "price": 650.6,
+      "change": 24.9,
+      "change_percent": 3.9795,
+      "volume": 15585747
+    }
+  ],
+  "losers": [],
+  "most_active": [
+    {
+      "symbol": "AMZN",
+      "price": 255.26,
+      "change": 0.74,
+      "change_percent": 0.2907,
+      "volume": 30145909
+    },
+    {
+      "symbol": "META",
+      "price": 650.6,
+      "change": 24.9,
+      "change_percent": 3.9795,
+      "volume": 15585747
+    }
+  ]
+}
