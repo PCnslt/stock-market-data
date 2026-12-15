@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-15T05:08:46.797131",
+  "data_source": "alpha_vantage",
+  "gainers": [
+    {
+      "symbol": "TSLA",
+      "price": 362.57,
+      "change": 13.4,
+      "change_percent": 3.8377,
+      "volume": 44133588
+    }
+  ],
+  "losers": [],
+  "most_active": [
+    {
+      "symbol": "TSLA",
+      "price": 362.57,
+      "change": 13.4,
+      "change_percent": 3.8377,
+      "volume": 44133588
+    }
+  ]
+}
