@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-16T03:44:36.718730",
+  "timestamp": "2026-12-16T18:56:55.756171",
   "data_source": "alpha_vantage",
-  "gainers": [],
-  "losers": [
+  "gainers": [
     {
-      "symbol": "AMZN",
-      "price": 250.87,
-      "change": -2.41,
-      "change_percent": -0.9515,
-      "volume": 37438390
+      "symbol": "TSLA",
+      "price": 366.18,
+      "change": 3.61,
+      "change_percent": 0.9957,
+      "volume": 31232050
     }
   ],
+  "losers": [],
   "most_active": [
     {
-      "symbol": "AMZN",
-      "price": 250.87,
-      "change": -2.41,
-      "change_percent": -0.9515,
-      "volume": 37438390
+      "symbol": "TSLA",
+      "price": 366.18,
+      "change": 3.61,
+      "change_percent": 0.9957,
+      "volume": 31232050
     }
   ]
 }
