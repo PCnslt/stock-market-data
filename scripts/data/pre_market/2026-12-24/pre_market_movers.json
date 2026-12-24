@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-24T15:43:16.699944",
+  "data_source": "alpha_vantage",
+  "gainers": [
+    {
+      "symbol": "AAPL",
+      "price": 342.43,
+      "change": 0.89,
+      "change_percent": 0.2606,
+      "volume": 24437843
+    },
+    {
+      "symbol": "TSLA",
+      "price": 394.02,
+      "change": 1.86,
+      "change_percent": 0.4743,
+      "volume": 20913209
+    }
+  ],
+  "losers": [],
+  "most_active": [
+    {
+      "symbol": "AAPL",
+      "price": 342.43,
+      "change": 0.89,
+      "change_percent": 0.2606,
+      "volume": 24437843
+    },
+    {
+      "symbol": "TSLA",
+      "price": 394.02,
+      "change": 1.86,
+      "change_percent": 0.4743,
+      "volume": 20913209
+    }
+  ]
+}
