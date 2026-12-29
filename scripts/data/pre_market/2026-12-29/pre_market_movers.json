@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-29T16:32:26.794792",
+  "data_source": "alpha_vantage",
+  "gainers": [],
+  "losers": [
+    {
+      "symbol": "AMZN",
+      "price": 274.04,
+      "change": -0.17,
+      "change_percent": -0.062,
+      "volume": 21317337
+    }
+  ],
+  "most_active": [
+    {
+      "symbol": "AMZN",
+      "price": 274.04,
+      "change": -0.17,
+      "change_percent": -0.062,
+      "volume": 21317337
+    }
+  ]
+}
