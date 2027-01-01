@@ -1,0 +1,37 @@
+{
+  "timestamp": "2027-01-01T16:42:33.984763",
+  "data_source": "alpha_vantage",
+  "gainers": [],
+  "losers": [
+    {
+      "symbol": "GOOGL",
+      "price": 281.25,
+      "change": -0.8,
+      "change_percent": -0.2836,
+      "volume": 20865805
+    },
+    {
+      "symbol": "META",
+      "price": 703.13,
+      "change": -2.06,
+      "change_percent": -0.2921,
+      "volume": 14062391
+    }
+  ],
+  "most_active": [
+    {
+      "symbol": "GOOGL",
+      "price": 281.25,
+      "change": -0.8,
+      "change_percent": -0.2836,
+      "volume": 20865805
+    },
+    {
+      "symbol": "META",
+      "price": 703.13,
+      "change": -2.06,
+      "change_percent": -0.2921,
+      "volume": 14062391
+    }
+  ]
+}
